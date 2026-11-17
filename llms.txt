@@ -1,0 +1,29 @@
+# GrowInvoice AI
+
+> GrowInvoice AI is an AI-powered invoice automation tool by Ontario Grow Media. It captures invoices by photo upload, email, or WhatsApp, extracts the key data automatically, organizes everything in one place, and answers questions about your invoices in English or Arabic. Built for small businesses, accountants, and contractors in Ontario, Canada.
+
+## Features
+
+- [Capture invoices](https://app.ontgmedia.com): upload photos or PDFs, forward invoices by email, or send them via WhatsApp.
+- [AI extraction](https://app.ontgmedia.com): supplier, reference number, invoice date, currency, subtotal, tax, total, and category — extracted automatically from every invoice.
+- [Ask GrowInvoice](https://app.ontgmedia.com): ask questions about your invoices in English or Arabic, by text or voice dictation.
+- [Vendor intelligence](https://app.ontgmedia.com): spending grouped by vendor.
+- [Reports and audit binder](https://app.ontgmedia.com): downloadable reports and an audit binder for tax time.
+- [QuickBooks sync](https://app.ontgmedia.com): sync invoices with QuickBooks on the Business plan.
+
+## Who it's for
+
+- Small business owners who receive piles of paper invoices and supplier receipts.
+- Accountants and bookkeepers who process client invoices.
+- Contractors and trades businesses with high volumes of supplier receipts.
+
+## Pricing
+
+- Home: CA$2.99/month, up to 100 invoices.
+- Business: CA$6.99/month, up to 1,500 invoices.
+- 30-day free trial, up to 100 invoices, no payment required to start.
+
+## Links
+
+- [GrowInvoice AI](https://app.ontgmedia.com)
+- [Ontario Grow Media](https://ontgmedia.com)
