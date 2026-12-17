@@ -20,7 +20,7 @@
 ## Pricing
 
 - Home: CA$2.99/month, up to 100 invoices.
-- Business: CA$6.99/month, up to 1,500 invoices.
+- New Business subscriptions: CA$9.99/month for up to 500 shared invoices per month. At the limit, wait for renewal or contact support about an upgrade. No overage charges. Existing subscribers keep their current terms.
 - 30-day free trial, up to 100 invoices, no payment required to start.
 
 ## Links
